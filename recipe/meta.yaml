@@ -3,7 +3,7 @@
 
 package:
   name: r-tidypredict
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 92ae52ba088effe23172c43102d0782749064267ef1c5dbbe4e524c0a8079eda
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
